@@ -1,0 +1,76 @@
+body {
+  font-family: system-ui, Arial, sans-serif;
+  background: #f3f4f6;
+  margin: 0;
+  padding: 0;
+}
+
+.app-container {
+  max-width: 760px;
+  margin: 32px auto;
+  padding: 0 16px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.error {
+  color: crimson;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.guest-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  overflow: hidden;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+th,
+td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+th {
+  text-align: left;
+  background: #f0f0f0;
+}
+
+.guest-row {
+  cursor: pointer;
+}
+
+.guest-row:hover {
+  background: #fff7c2;
+}
+
+.details {
+  background: white;
+  padding: 20px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+.back-btn {
+  background: #e5e7eb;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.back-btn:hover {
+  background: #d1d5db;
+}
+
+.hint {
+  margin-top: 16px;
+  color: #666;
+  text-align: center;
+}
